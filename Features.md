@@ -1,6 +1,6 @@
 
 * Compiled with UberTC Toolchain 6.0 (XZ Compression, a15 optimizations, Ofast, graphite)
-* Governors: Arteractive, Zzmoove
+* Governors: Arteractive, Zzmoove, yankactive
 * i/o-Scheduler:bfq
 * ARCH_Power and SCHED_Autogroup enabled
 * Memutils
