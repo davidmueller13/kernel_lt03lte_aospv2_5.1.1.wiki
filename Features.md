@@ -1,7 +1,7 @@
 
 * Compiled with UberTC Toolchain 6.0 (XZ Compression, a15 optimizations, Ofast, graphite)
 * Governors: Arteractive, Zzmoove, yankactive
-* i/o-Scheduler:bfq
+* i/o-Scheduler:bfq,zen
 * ARCH_Power and SCHED_Autogroup enabled
 * Memutils
 * Touchboost Driver
