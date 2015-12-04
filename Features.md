@@ -4,6 +4,7 @@
 * i/o-Scheduler:bfq,zen
 * ARCH_Power and SCHED_Autogroup enabled
 * Memutils
+* Intelli Plug
 * Andreno Idler
 * Powersuspend Driver
 * Dynamic Fsync Control
