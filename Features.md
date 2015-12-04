@@ -1,10 +1,11 @@
 
-* Compiled with SaberMod Toolchain 6.0 (XZ Compression, a15 optimizations, Ofast, graphite)
+* Compiled with SaberMod Toolchain 4.9 (XZ Compression, a15 optimizations, Ofast, graphite, flags)
 * Governors: Arteractive, Zzmoove, yankactive
-* i/o-Scheduler:bfq,zen
+* i/o-Scheduler:bfq,zen, tripndroid
 * ARCH_Power and SCHED_Autogroup enabled
 * Memutils
 * Intelli Plug
+* POWER_EFFICIENT workqueues
 * Andreno Idler
 * Powersuspend Driver
 * Dynamic Fsync Control
@@ -13,4 +14,3 @@
 * Faux Sound Control
 * SELinux permanent permissive
 * Flashable Zip: AnyKernel, init.d Support
-
