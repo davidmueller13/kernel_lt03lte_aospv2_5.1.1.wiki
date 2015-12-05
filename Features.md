@@ -4,8 +4,9 @@
 * i/o-Scheduler:bfq,zen, tripndroid
 * ARCH_Power and SCHED_Autogroup enabled
 * Memutils
-* Intelli Plug
+* Intelli and MSM Plug
 * POWER_EFFICIENT workqueues
+* Simple GPU Algorithm
 * Andreno Idler
 * Powersuspend Driver
 * Dynamic Fsync Control
