@@ -1,5 +1,5 @@
 
-* Compiled with SaberMod Toolchain 4.9 (XZ Compression, a15 optimizations, Ofast, graphite, flags)
+* Compiled with SaberMod Toolchain 4.9 (LZ4 Compression, a15 optimizations, Ofast, graphite, flags)
 * Governors: Arteractive, Zzmoove, yankactive
 * i/o-Scheduler:bfq,zen, tripndroid
 * ARCH_Power and SCHED_Autogroup enabled
