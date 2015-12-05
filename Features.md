@@ -14,3 +14,6 @@
 * Faux Sound Control
 * SELinux permanent permissive
 * Flashable Zip: AnyKernel, init.d Support
+
+
+features that won't be added for now:CPU Overclocking, GPU Overclocking, ZRAM
