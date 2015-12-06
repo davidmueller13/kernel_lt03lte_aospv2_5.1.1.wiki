@@ -18,3 +18,4 @@
 
 
 features that won't be added for now:CPU Overclocking, GPU Overclocking, ZRAM
+planned:Linux Kernel Updates, LTO Compiling, more Govs and ioscheds, Stweaks and Synapse Support
